@@ -8,6 +8,18 @@ You can delete your ListNest account and its data at any time.
 2. Tap **Profile** in the top-right corner.
 3. Tap **Delete account** and confirm.
 
+## Delete only some of your data
+
+You don't have to delete your account to remove data:
+
+- **An item** — tap ✕ next to it.
+- **A list** — open it and tap **Delete** (lists you own are removed for
+  everyone), or **Leave** a list someone shared with you.
+- **Your "Frequently bought" history** — email us (below) with the subject
+  "Delete my history" and we'll clear it within 30 days.
+
+Deleted items and lists are removed from our database immediately.
+
 ## Without the app
 
 Email **khmelovski+androidStore@gmail.com** from the address you use for ListNest, with the
