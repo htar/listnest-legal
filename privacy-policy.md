@@ -40,8 +40,9 @@ same data is sent to **Groq**. Some requests may therefore reach both.
 
 We do not add your email, account ID, list titles or notification token to
 these requests. Please do not type personal information into product names or
-the wish field. Our server keeps generated ideas in memory for up to ten
-minutes. We do not store the wish or use it for anything else.
+the wish field. Our server keeps the request and the generated ideas in
+memory for up to ten minutes, so that repeating a request is faster. We do not
+save the wish in our database or use it for anything else.
 
 You can withdraw permission at any time in the AI settings on the pantry
 screen. This stops future requests, not ones already processed.
