@@ -29,15 +29,20 @@ confirm by email.
 ## What gets deleted
 
 - Your account (email address and sign-in details)
-- Every list you own, including its items — for everyone it was shared with
-- Your membership in lists other people shared with you (their lists stay)
+- Every list and shared pantry you own, including their items — for everyone
+  they were shared with
+- Your private pantry, saved recipes, templates, meal plans, shopping and
+  spending history, notification registrations and AI recipe reports
+- Your membership in lists and pantries other people shared with you (their
+  lists and pantries stay)
 
 ## What is kept
 
-- Nothing from your account in our live database. Provider backups roll off
-  within about 30 days.
-- Anonymous analytics events (not linked to your email) are kept by Google
-  Analytics for up to 14 months.
+- Products you added to other people's lists and pantries. A shared pantry may
+  still show the name saved with them; email us if you want it removed.
+- Provider backups, which roll off within about 30 days.
+- Analytics events, linked to your account ID but not to your email, kept by
+  Google Analytics for up to 14 months.
 - Purchase records required by Apple/Google for tax and accounting. Deleting
   your account does **not** cancel a subscription — cancel it in your App
   Store or Google Play account settings.
